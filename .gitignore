@@ -1,0 +1,5 @@
+.idea/
+
+# FUCK YOU MACOS
+__MACOSX/
+.DS_Store
